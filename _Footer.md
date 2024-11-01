@@ -1,1 +1,1 @@
-My curated list of useful weblinks
+My curated collection of valuable web resources
