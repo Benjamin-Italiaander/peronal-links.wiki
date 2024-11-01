@@ -2,7 +2,7 @@
 - [borgbackup](https://www.borgbackup.org/) -  Deduplicating archiver with compression and encryption
 
 
-[borgbackup](https://www.borgbackup.org/)
+- [borgbackup](https://www.borgbackup.org/)
 : Deduplicating archiver with compression and encryption
 
 
