@@ -3,7 +3,7 @@
 
 
 [borgbackup](https://www.borgbackup.org/)
-- Deduplicating archiver with compression and encryption
+: Deduplicating archiver with compression and encryption
 
 
 Term 2
