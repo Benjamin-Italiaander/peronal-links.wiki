@@ -5,4 +5,4 @@
 - [Conquer of completion](https://github.com/neoclide/coc.nvim/wiki) is a extention for vim in Nodejs for vim & neovim, load extensions like VSCode and host language servers.  [Github](https://github.com/neoclide/coc.nvim)
 
 ## chat tools
-- [nchat](https://github.com/d99kris/nchat) is a linux commandline chat application for WhatsApp build by [Kristofer Berggren](https://d99kris.github.io/) nchat also works with telegram. It's the best linux cli whatsapp chat option at the moment.
+- [nchat](https://github.com/d99kris/nchat) - a linux commandline chat application for WhatsApp build by [Kristofer Berggren](https://d99kris.github.io/) nchat also works with telegram. It's the best linux cli whatsapp chat option at the moment.
