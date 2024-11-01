@@ -1,2 +1,2 @@
-- [UrBackup](https://www.urbackup.org/) - Open Source client/server backup system
-- [borgbackup](https://www.borgbackup.org/) -  Deduplicating archiver with compression and encryption
+- [UrBackup](https://www.urbackup.org/) -&ensp;Open Source client/server backup system
+- [borgbackup](https://www.borgbackup.org/) -&ensp;Deduplicating archiver with compression and encryption
