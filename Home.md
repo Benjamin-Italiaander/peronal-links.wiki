@@ -12,3 +12,7 @@ Here are some links to projects and tools that i find interesting
 - [Code versioning and git](./Code-version-control)
 - [Build static websites in Linux](./Linux-website-builders)
 
+# Tutorials
+- [Linux bash tutorials](./Linux-bash-tutorials-i-found-handy-and-clear) - A collection of tutorials that becomes handy at some point
+
+
