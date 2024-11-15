@@ -7,4 +7,5 @@ Here are some links to projects and tools that i find interesting
 
 # Linux systems and services
 - [Linux cluster management](./Linux-cluster-management)
+- [Build static websites in Linux](./Linux-website-builders)
 
