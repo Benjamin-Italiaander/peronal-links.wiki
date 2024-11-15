@@ -14,5 +14,6 @@ Here are some links to projects and tools that i find interesting
 
 # Tutorials
 - [Linux bash tutorials](./Linux-bash-tutorials-i-found-handy-and-clear) - A collection of tutorials that becomes handy at some point
+- [Linux cheatsheets](./Linux-cheatsheets) -  Some handy cheatsheets i found
 
 
