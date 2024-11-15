@@ -6,6 +6,7 @@ Here are some links to projects and tools that i find interesting
 
 # Linux systems and services
 - [Linux cluster management](./Linux-cluster-management)
+- [Linux kvm tools](./Linux-server-virtualization-tools) - Tools i use for linux server virtualisation
 
 # Coding and Building
 - [Code versioning and git](./Code-version-control)
