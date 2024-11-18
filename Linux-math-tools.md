@@ -3,4 +3,6 @@
 
 # Katex
 - [KaTeX](https://katex.org/) is a fast, easy-to-use JavaScript library for TeX math rendering on the web. Find KaTeX on [GitHub](https://github.com/KaTeX/KaTeX)
+
+# MatPlotLib
 - [Matplotlib](https://matplotlib.org/stable/) is a comprehensive library for creating static, animated, and interactive visualizations
