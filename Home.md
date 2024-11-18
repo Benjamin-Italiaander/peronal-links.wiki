@@ -5,8 +5,8 @@ Here are some links to projects and tools that i find interesting
 - [Linux cli spreadsheet](./Linux-cli-spreadsheet) - Make a spreadsheet in the Linux cli
  
 # Linux systems and services
-> [Linux cluster management](./Linux-cluster-management) - Centralized cluster-management for Linux
-> [Linux kvm tools](./Linux-server-virtualization-tools) - Tools i use for Linux server virtualisation
+## [Linux cluster management](./Linux-cluster-management) - Centralized cluster-management for Linux
+## [Linux kvm tools](./Linux-server-virtualization-tools) - Tools i use for Linux server virtualisation
 
 # Coding and Building
 - [Code versioning and git](./Code-version-control)
