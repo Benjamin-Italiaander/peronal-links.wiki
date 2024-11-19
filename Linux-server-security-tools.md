@@ -1,5 +1,5 @@
 ### CRS Project
-- The OWASP® CRS is a set of generic attack detection rules for use with [ModSecurity](https://www.modsecurity.org/) or compatible web application firewalls. The CRS aims to protect web applications from a wide range of attacks, including the OWASP Top Ten, with a minimum of false alerts. The CRS provides protection against many common attack categories. You can run this as a Proxy-filter to implement all the OWASP rule sets at once. With NGINX you need to use the latest ModSecurity. For NGINX you can [compile](https://github.com/owasp-modsecurity/ModSecurity/wiki) CRS inside ModSecurity 
+- The [OWASP®](https://coreruleset.org/) CRS is a set of generic attack detection rules for use with [ModSecurity](https://www.modsecurity.org/) or compatible web application firewalls. The CRS aims to protect web applications from a wide range of attacks, including the OWASP Top Ten, with a minimum of false alerts. The CRS provides protection against many common attack categories. You can run this as a Proxy-filter to implement all the OWASP rule sets at once. With NGINX you need to use the latest ModSecurity. For NGINX you can [compile](https://github.com/owasp-modsecurity/ModSecurity/wiki) CRS inside ModSecurity 
 
 ### UFW
 - Simple firewall module - not handy if you use dockers
