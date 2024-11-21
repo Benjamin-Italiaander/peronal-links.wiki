@@ -15,6 +15,7 @@ Here are some links to projects and tools that i find interesting
 
 # Apps and tools
 - [Linux math tools](./Linux-math-tools) - Render math to something good looking and more math tools
+- [Linux encryption tools](./Encrypt-files-and-store-passwords)
 
 # Tutorials
 - [Linux bash tutorials](./Linux-bash-tutorials-i-found-handy-and-clear) - A collection of tutorials that becomes handy at some point
