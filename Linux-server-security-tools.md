@@ -3,3 +3,6 @@
 
 ### UFW
 - Simple firewall module - not handy if you use dockers
+
+### Samhain
+- Linux based intrusion detection system  it provides file integrity checking and log file monitoring/analysis, as well as rootkit detection, port monitoring, detection of rogue SUID executables, and hidden processes. 
