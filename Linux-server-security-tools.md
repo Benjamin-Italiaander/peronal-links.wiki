@@ -5,4 +5,4 @@
 - Simple firewall module - not handy if you use dockers
 
 ### Samhain
-- [Samhain](https://la-samhna.de/samhain/index.html) Linux based intrusion detection system  it provides file integrity checking and log file monitoring/analysis, as well as rootkit detection, port monitoring, detection of rogue SUID executables, and hidden processes. You can run this on your desktop and servers. Samhain been designed to monitor multiple hosts with potentially different operating systems, providing centralized logging and maintenance, although it can also be used as standalone application on a single host.
+- [Samhain](https://la-samhna.de/samhain/index.html) is a Linux based intrusion detection system  it provides file integrity checking and log file monitoring/analysis, as well as rootkit detection, port monitoring, detection of rogue SUID executables, and hidden processes. You can run this on your desktop and servers. Samhain has been designed to monitor multiple hosts with potentially different operating systems, providing centralized logging and maintenance, although it can also be used as standalone application on a single host.
