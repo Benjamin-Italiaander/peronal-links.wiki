@@ -2,11 +2,6 @@
 title: 'Content creator'
 description: 'Tools to generate static web-content'
 ---
-************
-Contributing
-************
-
-
 
 # Pelican
 - [Pelican](https://github.com/getpelican) - a static site generator, written in Python Have a look at the [Themes](https://pelicanthemes.com/)
