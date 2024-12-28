@@ -1,8 +1,8 @@
 ---
 title: 'Cluster management'
-description: 'Cluste management tools'
+description: 'Linux cluster management tools'
 ---
 
 
-
+#Slurm
 - [Slurm open-source cluster resource management and job scheduling](https://github.com/SchedMD/slurm)
