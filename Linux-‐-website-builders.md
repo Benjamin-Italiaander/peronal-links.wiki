@@ -1,6 +1,6 @@
 ---
 title: 'Content creator'
-description: 'Tools to generate static webcontent'
+description: 'Tools to generate static web-content'
 ---
 
 
