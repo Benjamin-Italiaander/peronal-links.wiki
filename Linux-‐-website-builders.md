@@ -13,3 +13,6 @@ description: 'Tools to generate static web-content'
 
 # mkdocs
 - [mkdocs](https://www.mkdocs.org/getting-started/) - A friendly document generator wide used. [Here](https://github.com/mkdocs/catalog) is a great list with themes, projects and plugins used with mkdocs. 
+
+# Pygments
+- [pygments](https://pygments.org/) - is a nice and usable html syntax highlighter.
