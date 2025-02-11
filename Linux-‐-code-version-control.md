@@ -3,7 +3,7 @@ title: 'code versioning'
 description: 'GitHub like Linux code versioning tools'
 ---
 
-- [Git-scm](https://git-scm.com/) Free and opensource git 
+- [Git-scm](https://git-scm.com/) Free and opensource git whith a good manual and even [videos](https://git-scm.com/videos)
 
 # Kallithea 
 - [Kallithea](https://kallithea-scm.org/) - A tool for Mercurial and Git with a built-in push/pull server, with full text search and code-review.
