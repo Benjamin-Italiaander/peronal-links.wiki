@@ -16,3 +16,6 @@ description: 'Mail enviorement tools for setting up a working on-premise mailser
 
 # mailcow
 [mailcow](https://mailcow.email/) is a mailserver running inside a docker, mailcow uses SOGo, ClamAV and more
+
+# PostfixAdmin
+[PostfixAdmin](https://github.com/postfixadmin/) Is a gui for postfix, i never used it myself before, but maybe in the future it might be handy to have a look at it.
