@@ -2,7 +2,8 @@
 title: 'virtualization'
 description: 'Linux tools for machine virtualization'
 ---
-
+# dockur
+With [dockur](https://github.com/dockur/windows) you can run Windows inside a Docker container. It's a really funny project,because it runs kvm insidea docker container. I did not try it yet, but maybe in the near future i will. Also nice for inspiration to build other virtual-machines in docker. 
 
 
 # virt-backup
