@@ -19,3 +19,6 @@ description: 'Mail enviorement tools for setting up a working on-premise mailser
 
 # PostfixAdmin
 [PostfixAdmin](https://github.com/postfixadmin/) Is a gui for postfix, i never used it myself before, but maybe in the future it might be handy to have a look at it.
+
+# Docker-mailserver
+[docker-mailserver](https://github.com/docker-mailserver) Never did try it.
