@@ -12,3 +12,6 @@ description: 'GitHub like Linux code versioning tools'
 # Gitea
 - [gitea](https://github.com/go-gitea/gitea) - The goal of gitea is to make the easiest, fastest, and most painless way of setting up a self-hosted Git service.
 
+# Terminalizer
+- [Terminalizer](https://github.com/faressoft/terminalizer) is a powerful tool that records and animates your terminal output. It captures your terminal sessions and generates smooth, high-quality animated GIFs.
+
